@@ -4,24 +4,33 @@
 
 面向快速建立「全景印象」——适合复习总览，也适合随手翻阅。
 
-## 直接使用（推荐）
+## 在线访问
 
-仓库根目录提供离线单文件：
+GitHub Pages 主页（图文分离、适合网页打开）：
 
-- **[`唐诗三百首.html`](./唐诗三百首.html)**（约 13MB，含全部数据、界面与意象图）
+**https://weponusa.github.io/tangshi-300/**
 
-用浏览器直接打开即可，无需安装或本地服务器。手机可隔空投送后用 Safari / Chrome 打开。
+源码目录：[`docs/`](./docs/)（`index.html` + `imagery/`）。
+
+## 离线单文件
+
+仓库根目录另有**全内嵌**离线包（一个文件带走）：
+
+- **[`唐诗三百首.html`](./唐诗三百首.html)**（约 13MB，数据 + 界面 + 意象图全部打进 HTML）
+
+双击用浏览器打开即可。手机可隔空投送后用 Safari / Chrome 打开。
 
 ## 本地开发
 
 ```bash
 npm install
-npm run data    # 生成 / 校验 JSON 数据
-npm run dev     # 开发服务器
-npm run build   # 产出 唐诗三百首.html（默认内嵌 imagery）
+npm run data          # 生成 / 校验 JSON 数据
+npm run dev           # 开发服务器
+npm run build         # 产出全内嵌 唐诗三百首.html
+npm run build:pages   # 更新 docs/（Pages）并再生成全内嵌包
 ```
 
-轻量包（图外置到 `imagery/` 目录）：
+仅轻量包（图外置到根目录 `imagery/`）：
 
 ```bash
 EMBED_IMAGERY=0 npm run build

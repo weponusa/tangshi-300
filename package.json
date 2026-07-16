@@ -8,6 +8,7 @@
     "dev": "vite",
     "build": "npm run data && tsc -b && vite build && node scripts/package-html.mjs",
     "build:html": "npm run build",
+    "build:pages": "EMBED_IMAGERY=0 npm run build && rm -rf docs && mkdir -p docs && cp 唐诗三百首.html docs/index.html && rsync -a --exclude='.tmp' --exclude='_errors.json' --exclude='_gen.log' --exclude='_prompts' imagery/ docs/imagery/ && npm run build",
     "map:outline": "node scripts/build-tang-outline.mjs",
     "imagery": "node scripts/gen-imagery.mjs",
     "imagery:sample": "node scripts/gen-imagery.mjs --limit 3 --force",
