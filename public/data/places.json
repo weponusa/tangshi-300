@@ -1,0 +1,266 @@
+[
+  {
+    "id": "changan",
+    "name": "长安",
+    "region": "关中",
+    "lon": 108.94,
+    "lat": 34.27,
+    "note": "唐都城，今西安一带"
+  },
+  {
+    "id": "luoyang",
+    "name": "洛阳",
+    "region": "中原",
+    "lon": 112.45,
+    "lat": 34.62,
+    "note": "东都"
+  },
+  {
+    "id": "jinling",
+    "name": "金陵",
+    "region": "江南",
+    "lon": 118.8,
+    "lat": 32.06,
+    "note": "今南京"
+  },
+  {
+    "id": "yangzhou",
+    "name": "扬州",
+    "region": "江南",
+    "lon": 119.42,
+    "lat": 32.39,
+    "note": "运河名城"
+  },
+  {
+    "id": "suzhou",
+    "name": "苏州",
+    "region": "江南",
+    "lon": 120.62,
+    "lat": 31.3,
+    "note": "姑苏、枫桥"
+  },
+  {
+    "id": "hangzhou",
+    "name": "杭州",
+    "region": "江南",
+    "lon": 120.15,
+    "lat": 30.28,
+    "note": "钱塘"
+  },
+  {
+    "id": "xuanzhou",
+    "name": "宣城",
+    "region": "江南",
+    "lon": 118.76,
+    "lat": 30.95,
+    "note": "宣州"
+  },
+  {
+    "id": "chuzhou",
+    "name": "滁州",
+    "region": "江淮",
+    "lon": 118.32,
+    "lat": 32.3,
+    "note": "西涧"
+  },
+  {
+    "id": "xunyang",
+    "name": "浔阳",
+    "region": "江南",
+    "lon": 115.99,
+    "lat": 29.71,
+    "note": "江州，今九江"
+  },
+  {
+    "id": "wuchang",
+    "name": "武昌",
+    "region": "荆楚",
+    "lon": 114.3,
+    "lat": 30.55,
+    "note": "黄鹤楼"
+  },
+  {
+    "id": "dongting",
+    "name": "洞庭",
+    "region": "荆楚",
+    "lon": 113.02,
+    "lat": 29.35,
+    "note": "洞庭湖、岳阳"
+  },
+  {
+    "id": "jingmen",
+    "name": "荆门",
+    "region": "荆楚",
+    "lon": 112.2,
+    "lat": 31.04,
+    "note": "荆门山、江陵一带"
+  },
+  {
+    "id": "chengdu",
+    "name": "成都",
+    "region": "巴蜀",
+    "lon": 104.07,
+    "lat": 30.67,
+    "note": "蜀中"
+  },
+  {
+    "id": "kuizhou",
+    "name": "夔州",
+    "region": "巴蜀",
+    "lon": 109.52,
+    "lat": 31.05,
+    "note": "今奉节一带"
+  },
+  {
+    "id": "baishandi",
+    "name": "白帝城",
+    "region": "巴蜀",
+    "lon": 109.58,
+    "lat": 31.04,
+    "note": "瞿塘峡口"
+  },
+  {
+    "id": "leshan",
+    "name": "峨眉",
+    "region": "巴蜀",
+    "lon": 103.48,
+    "lat": 29.55,
+    "note": "峨眉山"
+  },
+  {
+    "id": "lushan",
+    "name": "庐山",
+    "region": "江南",
+    "lon": 115.98,
+    "lat": 29.58,
+    "note": "匡庐"
+  },
+  {
+    "id": "zhongnan",
+    "name": "终南",
+    "region": "关中",
+    "lon": 108.95,
+    "lat": 33.95,
+    "note": "终南山"
+  },
+  {
+    "id": "weicheng",
+    "name": "渭城",
+    "region": "关中",
+    "lon": 108.76,
+    "lat": 34.35,
+    "note": "渭水驿、送别"
+  },
+  {
+    "id": "lantian",
+    "name": "蓝田",
+    "region": "关中",
+    "lon": 109.32,
+    "lat": 34.15,
+    "note": "蓝田关、辋川近域"
+  },
+  {
+    "id": "taishan",
+    "name": "泰山",
+    "region": "山东",
+    "lon": 117.1,
+    "lat": 36.25,
+    "note": "岱宗"
+  },
+  {
+    "id": "youzhou",
+    "name": "幽州",
+    "region": "河北",
+    "lon": 116.4,
+    "lat": 39.9,
+    "note": "幽州台"
+  },
+  {
+    "id": "yumen",
+    "name": "玉门关",
+    "region": "边塞",
+    "lon": 97.03,
+    "lat": 40.35,
+    "note": "河西走廊西端"
+  },
+  {
+    "id": "liangzhou",
+    "name": "凉州",
+    "region": "边塞",
+    "lon": 102.64,
+    "lat": 37.93,
+    "note": "今武威一带"
+  },
+  {
+    "id": "luntai",
+    "name": "轮台",
+    "region": "边塞",
+    "lon": 84.25,
+    "lat": 41.97,
+    "note": "安西/北庭前线"
+  },
+  {
+    "id": "shouxiang",
+    "name": "受降城",
+    "region": "边塞",
+    "lon": 108.8,
+    "lat": 40.7,
+    "note": "鄂尔多斯黄河外"
+  },
+  {
+    "id": "yinshan",
+    "name": "阴山",
+    "region": "边塞",
+    "lon": 109.8,
+    "lat": 41.2,
+    "note": "阴山山脉"
+  },
+  {
+    "id": "qinhuai",
+    "name": "秦淮",
+    "region": "江南",
+    "lon": 118.78,
+    "lat": 32.02,
+    "note": "金陵秦淮河"
+  },
+  {
+    "id": "bashan",
+    "name": "巴山",
+    "region": "巴蜀",
+    "lon": 106.8,
+    "lat": 31.5,
+    "note": "巴山楚水"
+  },
+  {
+    "id": "xiangyang",
+    "name": "襄阳",
+    "region": "荆楚",
+    "lon": 112.14,
+    "lat": 32.04,
+    "note": "孟浩然故里一带"
+  },
+  {
+    "id": "jiangnan_generic",
+    "name": "江南",
+    "region": "江南",
+    "lon": 120.1,
+    "lat": 30.8,
+    "note": "泛指江南"
+  },
+  {
+    "id": "saibei_generic",
+    "name": "塞北",
+    "region": "边塞",
+    "lon": 106,
+    "lat": 40.5,
+    "note": "泛指边塞"
+  },
+  {
+    "id": "unknown",
+    "name": "地点未详",
+    "region": "未详",
+    "lon": 112.5,
+    "lat": 28,
+    "note": "正文难定写作地，仅作备查"
+  }
+]
